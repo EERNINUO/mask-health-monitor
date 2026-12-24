@@ -9,7 +9,7 @@
   </a>                                  
   <br/>
   <a href="https://raw.githubusercontent.com/EERNINUO/mask-health-monitor/main/LICENSE" style="margin: 2px;">
-    <img src="https://img.shields.io/badge/License-MIT-red" alt="许可证">
+    <img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="许可证">
   </a>
   <a href="https://raw.githubusercontent.com/EERNINUO/mask-health-monitor/main/LICENSE" style="margin: 2px;">
     <img src="https://img.shields.io/badge/License-CC--BY--SA--4.0-green" alt="许可证">
@@ -63,7 +63,7 @@
 ```text
 mask-type-health-monitoring-system/  
 ├── README.md                 
-├── LICENSE  # MIT
+├── LICENSE  # LicenseRef-MITNC-1.0
 ├── docs/ # 详细文档  
 │   └──  LICENSE # CC BY-SA 4.0    
 ├── firmware/   
@@ -135,7 +135,7 @@ python train.py                   # 执行训练脚本
 
 ## 📄 许可证
 - 硬件设计文件（原理图/PCB/BOM）：CERN-OHL-S-2.0
-- 固件与 Android 代码：MIT License
+- 固件与 Android 代码：LicenseRef-MITNC-1.0
 - 文档与模型权重：CC BY-SA 4.0
 
 选择不同许可证是为了明确区分设计文档、开源代码与硬件设计的重用权限。
